@@ -1,4 +1,5 @@
 from .agents import AgentInfo, AgentResponse, LLMResponse, ResponseType, Role, AgentEvents
+from .client import RetryPolicy
 from .users import User
 
 from .message import Message
@@ -25,6 +26,7 @@ __all__ = [
     "AgentInfo", 
     "AgentEvents",
     "User", 
+    "RetryPolicy",
     "ToolCall", 
     "Message", 
     "Role", 
