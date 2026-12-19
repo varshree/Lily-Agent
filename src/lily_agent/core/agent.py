@@ -1,6 +1,6 @@
 from ..adapters.adapter import AgentAdapter
-from .events.event_dispatcher import EventDispatcher
-from .events.agent_events import AgentEvents
+from ..agents.events.event_dispatcher import EventDispatcher
+from ..agents.events.agent_events import AgentEvents
 from ..types import User, LLMResponse, Role
 from ..types.stream import AgentStreamEvent
 
