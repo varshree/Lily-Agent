@@ -1,4 +1,4 @@
-from .agents import AgentInfo, AgentResponse, LLMResponse, ResponseType, Role
+from .agents import AgentInfo, AgentResponse, LLMResponse, ResponseType, Role, AgentEvents
 from .users import User
 
 from .message import Message
@@ -23,6 +23,7 @@ from .stream import (
 
 __all__ = [
     "AgentInfo", 
+    "AgentEvents",
     "User", 
     "ToolCall", 
     "Message", 
