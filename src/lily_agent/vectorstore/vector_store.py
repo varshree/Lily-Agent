@@ -1,6 +1,6 @@
 from abc import ABC, abstractmethod
 from typing import Any, Dict, List, Optional
-from ..schemas import VectorRetrieval
+from ..types import VectorRetrieval
 from uuid import UUID
 
 class VectorStore(ABC):
