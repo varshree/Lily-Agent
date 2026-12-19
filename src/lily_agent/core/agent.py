@@ -1,7 +1,6 @@
 from ..adapters.adapter import AgentAdapter
-from ..agents.events.event_dispatcher import EventDispatcher
-from ..agents.events.agent_events import AgentEvents
-from ..types import User, LLMResponse, Role
+from .event_dispatcher import EventDispatcher
+from ..types import User, LLMResponse, Role, AgentEvents
 from ..types.stream import AgentStreamEvent
 
 import logging
@@ -39,14 +38,14 @@ class AgentBase(ABC):
         Whether to stream the LLM response. Defaults to False.
     """
     def __init__(
-            self,
-            adapter: AgentAdapter,
-            *,
-            name: Optional[str] = "Lily",
-            key: Optional[Role] = Role.Assistant,
-            role: Optional[str] = "You are Lily, a helpful agent developed by Shree",
-            prompt: Optional[str] = "Respond accurately and effectively to user requests.",
-            stream: bool = False,
+        self,
+        adapter: AgentAdapter,
+        *,
+        name: Optional[str] = "Lily",
+        key: Optional[Role] = Role.Assistant,
+        role: Optional[str] = "You are Lily, a helpful agent developed by Shree",
+        prompt: Optional[str] = "Respond accurately and effectively to user requests.",
+        stream: bool = False,
     ) -> None:
 
         self.id = UUID("6d515d56-0b48-4c51-b31e-bd98df8554da")
