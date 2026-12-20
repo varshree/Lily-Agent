@@ -10,11 +10,10 @@ class VectorStore(ABC):
     @classmethod
     @abstractmethod
     async def new(cls, *args, **kwargs) -> Any:
-        ...
+        raise NotImplementedError
 
     def initialize(self, dimensions: int):
         self.dimensions = dimensions
-    
     
     @abstractmethod
     async def push(
@@ -25,16 +24,16 @@ class VectorStore(ABC):
         user_id: Optional[UUID | int], 
         metadata: Optional[dict]
     ):
-        ...
+        raise NotImplementedError
 
     @abstractmethod
     async def retrieve(self, query_embedding, k, filters) -> List[VectorRetrieval]:
-        ...
+        raise NotImplementedError
 
     @abstractmethod
     async def delete(self, filters: Dict[str, Any]) -> None:
-        ...
+        raise NotImplementedError
 
     @abstractmethod
     async def clear(self) -> None:
-        ...
+        raise NotImplementedError

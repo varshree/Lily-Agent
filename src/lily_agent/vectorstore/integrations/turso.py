@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from typing import Any, List, Optional, TYPE_CHECKING, Dict
-from ..vector_store import VectorStore
+from ...core.vector_store import VectorStore
 from ...types import VectorRetrieval
 
 if TYPE_CHECKING:
