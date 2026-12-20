@@ -8,7 +8,9 @@ class Embedder(ABC):
     def __init__(
         self, 
         model: str,
+        *
         dimensions: int,
+        client: Optional[httpx.AsyncClient] = None,
         base_endpoint: Optional[str]=None, 
         route: Optional[str]=None,
         api_key: Optional[str]=None,
@@ -24,7 +26,7 @@ class Embedder(ABC):
         self.config = kwargs
         self.timeout = timeout
 
-        self._network_client = httpx.AsyncClient(timeout=timeout)
+        self._network_client = client or httpx.AsyncClient(timeout=timeout)
 
 
     async def embed(self, text: str) -> List[float]:
