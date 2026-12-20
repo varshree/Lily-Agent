@@ -6,14 +6,14 @@ import httpx
 
 class Embedder(ABC):
     def __init__(
-            self, 
-            model: str,
-            dimensions: int,
-            base_endpoint: Optional[str]=None, 
-            route: Optional[str]=None,
-            api_key: Optional[str]=None,
-            timeout: float = 30.0,
-            **kwargs
+        self, 
+        model: str,
+        dimensions: int,
+        base_endpoint: Optional[str]=None, 
+        route: Optional[str]=None,
+        api_key: Optional[str]=None,
+        timeout: float = 30.0,
+        **kwargs
     ) -> None:
 
         self.model = model
