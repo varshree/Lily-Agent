@@ -1,5 +1,5 @@
 from typing import List, Optional
-from ..agent_registry import AgentInfo, AgentRegistry
+from ...core.registry import AgentInfo, AgentRegistry
 
 import json
 import os
